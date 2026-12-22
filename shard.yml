@@ -1,0 +1,10 @@
+name: ara3862
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Skills Trainer — hands-on accessible home trainer with progressive exercises and immediate feedback (ARA 3862, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3862:
+    main: src/main.cr
